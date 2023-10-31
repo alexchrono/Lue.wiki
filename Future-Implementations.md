@@ -11,3 +11,8 @@
 * In the dropdown menu on the main page, there will be a profile button.
 * Inside of the profile button, Users can add or edit their name.
 * Users can also layer desired clothing over their avatar, customizing appearance.
+
+## Bonus features
+
+# search bar
+# AWS s3 for uploading custom avatars.
