@@ -59,4 +59,21 @@ inside of the edit modal there should be an option to delete the habit.
 should I click the delete function inside of the edit modal, a seperate modal will open and require verification so I don't accidentally delete a habit.  I should have the option to delete, or cancel.  Should I click delete the main page should automatically update to reflect the change and the card is removed from the habit list. 
 
 
+2-daily tasks.
+I want to be able to categorize my daily tasks into three tabs: "Due Today," "Completed for the Day," and "Upcoming."
+When I complete a task i want the option to simply click a checkbox, and I want the task to change color to a dull gray, and I want to receive gold and experience based on the task’s difficulty level.
+Adding Daily tasks:
+As a logged-in user I want to add new daily tasks So that I can keep track of regular activities and habits.
+I want to be able to quickly add a daily task by typing just the title in a designated field and hitting enter OR by clicking a plus sign to the right.   Titles should be between three and fifty characters long, and I want immediate feedback if my input doesn’t meet this criteria.
+Upon adding a daily task, I want to see it immediately rendered at the top of my list, highlighted in yellow, and pre-filled with the text "Setup a schedule!".
 
+Editing daily tasks:
+I want to be able to organize my tasks and be able to mark them as completed.
+
+
+I want to interact with each daily task using an ellipsis dropdown menu which appears on hover, and provides options to edit, move the task to the top or bottom of the list, or delete it.
+
+
+when I click the edit option from the dropdown menu a modal should open.  The modal should contain fields for title, notes, checklist, difficulty, start date, repeat every schedule, and tags, with appropriate validation.
+any edits should immediately show up in the main page. 
+The modal should also provide an option to delete the daily task, requiring confirmation through another modal dialog.
