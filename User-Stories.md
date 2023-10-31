@@ -1,35 +1,40 @@
 # User Stories
 
+## Landing Page
+* As an unregistered and unauthorized user when I navigate to the homepage I see a simple signup form as well as a button to login on the top right.
+*The navigation menu will display.  we will see the profile dropdown on the right side of this and logo on the left side but no health bar.
+
 ## Users
 
-## Sign Up
+### Sign Up
 
 
-as ANY user that is not currently signed in, my first view of the webpage should be the landing page.
+*as ANY user that is not currently signed in, my first view of the webpage should be the landing page.
 
-When I'm on the landing/signup page:
-I would like to be able to signup by entering my desired username, email, and password TWICE for confirmation.
-I would like the website to log me in upon successful completion of the sign-up form.
-When I enter invalid data on the sign-up form:
-I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+ * When I'm on the landing/signup page:
+  *I should see both a signup form, and the menu in the top right which upon click gives me ability to login.
+  *I would like to be able to signup by entering my desired username, email, and password TWICE for confirmation.
+  *I would like the website to log me in upon successful completion of the sign-up form.
+  *I would like there to be an easily viewable option to login as demo user beneath the signup form.
+ * When I enter invalid data on the sign-up form:
+   *I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password). So that I can try again without needing to refill forms I entered valid data into.
+   
+
+
+
+### Log in
+ *As a registered and unauthorized user I would like to be able to enter either my choice of email or username as well as matching password on a clearly laid out form.
+  * When I'm on the /login page:
+   *I would like for the password to be entered in as asterisks for my privacy, but I would like the option to display it as characters.
+   *I would like the website to log me in upon successful completion of the log in form.
+   *I would also like there to be an option to log in as demo  user, which will automatically log me in and take me to the homepage and allow me to access the site as a normal user.
+
+  * When I enter invalid data on the login form:
+   *I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 So that I can try again without needing to refill forms I entered valid data into.
-I would like there to be an easily viewable option to login as demo user beneath the signup form.
-I would also like there to be an easily viewable option to login on the top right, should I already have an account.
 
 
-## Log in
-When I'm on the /login page:
-As a registered and unauthorized user I would like to be able to enter either my choice of email or username as well as matching password on a clearly laid out form.
-I would like for the password to be entered in as asterisks for my privacy, but I would like the option to display it as characters.
-I would like the website to log me in upon successful completion of the log in form.
-I would also like there to be an option to log in as demo  user, which will automatically log me in and take me to the homepage and allow me to access the site as a normal user.
-
-When I enter invalid data on the login form:
-I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-So that I can try again without needing to refill forms I entered valid data into.
-
-
-##Demo User
+### Demo User
 As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 When I'm on either the /signup or /login pages:
 I can click on a Demo User button to log me in and allow me access as a normal user.
