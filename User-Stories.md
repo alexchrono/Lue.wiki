@@ -76,4 +76,4 @@ I want to interact with each daily task using an ellipsis dropdown menu which ap
 
 when I click the edit option from the dropdown menu a modal should open.  The modal should contain fields for title, notes, checklist, difficulty, start date, repeat every schedule, and tags, with appropriate validation.
 any edits should immediately show up in the main page. 
-The modal should also provide an option to delete the daily task, requiring confirmation through another modal dialog.
+The modal should also provide an option to delete the daily task, requiring confirmation through another modal.
