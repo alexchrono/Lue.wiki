@@ -41,14 +41,14 @@ While on any page of the site:
 I can log out of my account and be redirected to the landing page.
 So that I can easily log out to keep my information secure.
 
-
-Adding Habits:
+#1. Habits
+##Adding Habits:
 As a logged-in user I want to be able to easily add new habits So that I can track my habits, both good and bad.
 I want to be able to enter a title for the habit on a readily available input field on the home page.   If the habit does not meet form validations I want to receive validation errors immediately.
 else I should simply be able to hit enter OR a plus sign to the right and add the habit.
 After adding a habit, I want to see just the title of the habit in the HABITS list below.
 
-Editing Habits:
+##Editing Habits:
 as  a logged in user I want to interact with the habits in my list and be able to position them where I like.
 When I mouse over a habit, an ellipsis should appear, and clicking on it should open a dropdown menu with options to edit, move the habit to the top or bottom of the list, or delete it.
 clicking edit habits should open a modal which allows me to update details or delete them as needed.
