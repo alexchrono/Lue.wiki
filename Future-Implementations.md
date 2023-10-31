@@ -14,5 +14,5 @@
 
 ## Bonus features
 
-# search bar
-# AWS s3 for uploading custom avatars.
+* search bar
+* AWS s3 for uploading custom avatars.
