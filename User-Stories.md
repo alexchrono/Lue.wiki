@@ -1,0 +1,62 @@
+# User Stories
+
+## Users
+
+## Sign Up
+
+
+as ANY user that is not currently signed in, my first view of the webpage should be the landing page.
+
+When I'm on the landing/signup page:
+I would like to be able to signup by entering my desired username, email, and password TWICE for confirmation.
+I would like the website to log me in upon successful completion of the sign-up form.
+When I enter invalid data on the sign-up form:
+I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+So that I can try again without needing to refill forms I entered valid data into.
+I would like there to be an easily viewable option to login as demo user beneath the signup form.
+I would also like there to be an easily viewable option to login on the top right, should I already have an account.
+
+
+## Log in
+When I'm on the /login page:
+As a registered and unauthorized user I would like to be able to enter either my choice of email or username as well as matching password on a clearly laid out form.
+I would like for the password to be entered in as asterisks for my privacy, but I would like the option to display it as characters.
+I would like the website to log me in upon successful completion of the log in form.
+I would also like there to be an option to log in as demo  user, which will automatically log me in and take me to the homepage and allow me to access the site as a normal user.
+
+When I enter invalid data on the login form:
+I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+So that I can try again without needing to refill forms I entered valid data into.
+
+
+##Demo User
+As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+When I'm on either the /signup or /login pages:
+I can click on a Demo User button to log me in and allow me access as a normal user.
+So that I can test the site's features and functionality without needing to stop and enter credentials.
+
+##Log Out
+As a logged in user, I want to log out via an easy to find log out button on the navigation bar's dropdown menu.
+While on any page of the site:
+I can log out of my account and be redirected to the landing page.
+So that I can easily log out to keep my information secure.
+
+
+Adding Habits:
+As a logged-in user I want to be able to easily add new habits So that I can track my habits, both good and bad.
+I want to be able to enter a title for the habit on a readily available input field on the home page.   If the habit does not meet form validations I want to receive validation errors immediately.
+else I should simply be able to hit enter OR a plus sign to the right and add the habit.
+After adding a habit, I want to see just the title of the habit in the HABITS list below.
+
+Editing Habits:
+as  a logged in user I want to interact with the habits in my list and be able to position them where I like.
+When I mouse over a habit, an ellipsis should appear, and clicking on it should open a dropdown menu with options to edit, move the habit to the top or bottom of the list, or delete it.
+clicking edit habits should open a modal which allows me to update details or delete them as needed.
+The modal should contain fields for the habit title, notes, positivity/negativity, difficulty, tags, and reset frequency, with appropriate validation and default values as described in my Kanban cards.  there should also be an option to delete the habit.
+Upon closing the modal, the card itself should show updates and should provide immediate visual feedback on the positivity/negativity of the habit by displaying green or red.  Different icons will display for positive or negative habits.
+Deleting Habits:
+inside of the edit modal there should be an option to delete the habit.
+should I click the delete function inside of the edit modal, a seperate modal will open and require verification so I don't accidentally delete a habit.  I should have the option to delete, or cancel.  Should I click delete the main page should automatically update to reflect the change and the card is removed from the habit list. 
+
+
+
